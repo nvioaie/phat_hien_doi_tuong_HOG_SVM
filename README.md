@@ -1,0 +1,1 @@
+# phat_hien_doi_tuong_HOG_SVM
